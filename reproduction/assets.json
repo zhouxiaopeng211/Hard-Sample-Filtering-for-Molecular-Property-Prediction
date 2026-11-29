@@ -1,0 +1,119 @@
+{
+  "repository": "zhouxiaopeng211/Hard-Sample-Filtering-for-Molecular-Property-Prediction",
+  "tag": "reproduction-2026-11-29",
+  "archives": {
+    "weights": {
+      "file": "hsfcl-weights.zip",
+      "bytes": 272105374,
+      "sha256": "37e400ada9753b16750977ec2f6c3d1facf91a2aac66b3cde439f0c0e5cc82df",
+      "entries": 108,
+      "parts": [
+        {
+          "file": "hsfcl-weights.zip.part01",
+          "bytes": 33554432,
+          "sha256": "dc0bda05d3aa0099f342cd075504282f08fc050e3a66cf5fb9ecd7b306caf625"
+        },
+        {
+          "file": "hsfcl-weights.zip.part02",
+          "bytes": 33554432,
+          "sha256": "37dc9c0883da3d62ed5fa806753d3f877d9448df511788d26fc4934e87c57b57"
+        },
+        {
+          "file": "hsfcl-weights.zip.part03",
+          "bytes": 33554432,
+          "sha256": "19cf4efcbed22a873dcdd09a6c39e116ab145a78574a3e20f3ec67112bb2abe8"
+        },
+        {
+          "file": "hsfcl-weights.zip.part04",
+          "bytes": 33554432,
+          "sha256": "c83e24b0d103f9d18804b33137a93ec7bf2d7976ea44a23e7eb6a3d902f22605"
+        },
+        {
+          "file": "hsfcl-weights.zip.part05",
+          "bytes": 33554432,
+          "sha256": "00d33864bed43e5ede38a03d21e9793f38313a0ff8e5baf288495b85cb229766"
+        },
+        {
+          "file": "hsfcl-weights.zip.part06",
+          "bytes": 33554432,
+          "sha256": "0846518997d4084e3e31630361c321d21697ec8ed448640780934e32947c66f0"
+        },
+        {
+          "file": "hsfcl-weights.zip.part07",
+          "bytes": 33554432,
+          "sha256": "f3905dcee02f5b46e4fbc789f1567f6ca3f2513125e4213cce47cc27a3c6efe9"
+        },
+        {
+          "file": "hsfcl-weights.zip.part08",
+          "bytes": 33554432,
+          "sha256": "393fc23a47995159f9d3796dc7239f914165502d74fd72866d95f3efdc265d8e"
+        },
+        {
+          "file": "hsfcl-weights.zip.part09",
+          "bytes": 3669918,
+          "sha256": "60f381ec4c261454cb96a11cc8b4e5bf1f8e09f37e1c8dfa47179b02900ee3df"
+        }
+      ]
+    },
+    "splits": {
+      "file": "hsfcl-splits.zip",
+      "bytes": 17910264,
+      "sha256": "9dbbeb68053b53ccac7d7e9dba450b21c86a915702c3aa79cf3367cd0fb4c65a",
+      "entries": 19
+    },
+    "matrices": {
+      "file": "hsfcl-matrices.zip",
+      "bytes": 261283663,
+      "sha256": "b872ab3511f43bef6c230d79684274bebfe1c09acfa993f40165f3c5c328a34c",
+      "entries": 8,
+      "parts": [
+        {
+          "file": "hsfcl-matrices.zip.part01",
+          "bytes": 33554432,
+          "sha256": "81c9ec6b26b2e8483ba695fef835257d3dc5c39f701dcf29c62562d669bda8cd"
+        },
+        {
+          "file": "hsfcl-matrices.zip.part02",
+          "bytes": 33554432,
+          "sha256": "23387ce6052192e81167a07a21baca60d7c6ef6b3154247bcdb14e2b67ff56f0"
+        },
+        {
+          "file": "hsfcl-matrices.zip.part03",
+          "bytes": 33554432,
+          "sha256": "eec42d185e484f2da371e2a6bc629d8086be958cdbba8731230f79e65c284d2d"
+        },
+        {
+          "file": "hsfcl-matrices.zip.part04",
+          "bytes": 33554432,
+          "sha256": "5b3ad3566c457aa20f8f13c728cac31cfee85a7fcce811bd843c786988af28af"
+        },
+        {
+          "file": "hsfcl-matrices.zip.part05",
+          "bytes": 33554432,
+          "sha256": "38f24dc2d73d744106215776a491876fddc23ceb24ea788caf62e8f6c8af09e9"
+        },
+        {
+          "file": "hsfcl-matrices.zip.part06",
+          "bytes": 33554432,
+          "sha256": "72178e23a0ce7bbc21fb836d3fa45f11b2c6faa40810537eb6d13f15e1aa0152"
+        },
+        {
+          "file": "hsfcl-matrices.zip.part07",
+          "bytes": 33554432,
+          "sha256": "ea1acf1e589230c3a72f324f058447543e329da1bb26f92721fdf2e198201489"
+        },
+        {
+          "file": "hsfcl-matrices.zip.part08",
+          "bytes": 26402639,
+          "sha256": "3a91412f18137d5cea40dacc2419742d48e32185622a1e47e4c9d1d479902420"
+        }
+      ]
+    },
+    "conformers": {
+      "file": "hsfcl-conformers.zip",
+      "bytes": 33392336,
+      "sha256": "f9f754721218c932530eae8be4035816ee7ff86c1b28e84105c092c340b79522",
+      "entries": 45310
+    }
+  }
+}

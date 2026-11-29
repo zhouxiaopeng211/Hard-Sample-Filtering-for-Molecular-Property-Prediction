@@ -1,0 +1,9 @@
+/.downloads/
+/inputs/
+/the_end_pth/
+/runs/
+/hsfcl/runs/
+/baselines/upstream/
+/baselines/upstream_results/
+__pycache__/
+*.py[cod]

@@ -1,0 +1,1168 @@
+{
+  "datasets": [
+    "HIV",
+    "ABBBP",
+    "bace",
+    "clintox"
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "conditions": {
+    "old_auc": "53d2b38061d00cfb1f9200fe60cd4debff88f8e0f046fe02de90fdd15c21dfde",
+    "new_loss": "279923478a47681e320b64c25ae4e5f650b6ad51b73ba04038e666da0f6bbfec",
+    "new_auc": "c75baeaeb28b32f298f813e90dd0d2fde560a9cd714261342ded4c11f3ba1ea2"
+  },
+  "input_sha256": {
+    "ABBBP": {
+      "train": "afa43fcbdc69f2b67075f37b8e1b83ab33159b73b4d650752f792cf72e35abeb",
+      "validation": "b8a0a9a1c9b7cd2425a75e0fe753e6db1e5ff63dc0931036336125721febec9d",
+      "test": "46842f89d9df6facb7aad165e6e0268b10f29059869e8d9f651df126a6793728"
+    },
+    "bace": {
+      "train": "23dc1d39b5e21e044a000193a353f1880e35d95e078684572d51f70ea34e60e3",
+      "validation": "460bfc5b5c6a4c58bb9ab6b8a021c8a35dab3297b84440fa420c0ebccc90a3cd",
+      "test": "815734b36b1323edb84a328cc8471a545e0bf61074d906e3c12f56cdf69a483c"
+    },
+    "clintox": {
+      "train": "3c7259d2e5cd33d650a5d3b490f87cd206c15751bdeae5173b27b0f0b2443815",
+      "validation": "7fa380f29330c1138c31e4151382bdd977db60d39918b23a1913c2c8daa09b18",
+      "test": "fcc46d8f38a0db8b27d86dd7578370fefb546a071553ded5a5d97f0e23342334"
+    },
+    "HIV": {
+      "train": "fb2447c07a656fb89363559a36a31cc541e0bcf62136356aa7c812ec8c506981",
+      "validation": "81d11ad5cef3fefbc990f4849445a0ccc17587e4c165c7f26a50f4ba630d4d8f",
+      "test": "c12cca5f9a495295c777555c511e9c492bbfc9bac20fda59e32194662ce88b02"
+    }
+  },
+  "matrix_sha256": {
+    "811HIV_similarity_active_0.csv": "457010122d09beeecfe50b1517735b69a5928cc752867adb610822411abf5ba5",
+    "811HIV_similarity_active_1.csv": "0c8259b95fe0bf7997fa30f812ebbf7087d36f1f41eb9a1eef409407909352f4",
+    "811ABBBP_similarity_active_0.csv": "c09bb3cda28cc6a8f66a256ed80f83c658dd1e30f4d0727b666ddb39875a9891",
+    "811ABBBP_similarity_active_1.csv": "8cf78100334b052827e07aef228ba93dd2ee5802e2abcd993ce713a1e2d3244f",
+    "811bace_similarity_active_0.csv": "031bf0886a918a5f114e2eea6f7a807d8684ca3d5b14d481658ad333ea0da4b9",
+    "811bace_similarity_active_1.csv": "f44d5761db3113733d85eab50445efd1c0d4e6eefadded5671c9c5d75ba63194",
+    "811clintox_similarity_active_0.csv": "167c58283765dbd7fca3940f4ce50ec9ed81fd502d82c623c1c3587383c59a01",
+    "811clintox_similarity_active_1.csv": "4c8d2a67c26aab7be4707ee6569cc9a3fc998ef11216f5df85e9c95a60f24be8"
+  },
+  "entries": [
+    {
+      "dataset": "ABBBP",
+      "condition": "old_auc",
+      "config": {
+        "variant": "no_ecfp",
+        "seed": 2027,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.1,
+        "random_ratio": 0,
+        "deterministic": false
+      },
+      "run_id": "BBBP-H10-R0-no_ecfp-S2027-46a86257546a",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ABBBP_old_auc_H10_R0_S2027.pth",
+        "run_id": "BBBP-H10-R0-S2027-b5c7626a7c88",
+        "sha256": "912c7d76d9135ad65a02e79d35a58ae555034d8e87d1851a81a5a60526b026cd",
+        "test_roc_auc": 0.6860702614379084
+      }
+    },
+    {
+      "dataset": "ABBBP",
+      "condition": "old_auc",
+      "config": {
+        "variant": "no_hsm",
+        "seed": 2027,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.1,
+        "random_ratio": 0,
+        "deterministic": false
+      },
+      "run_id": "BBBP-H10-R0-no_hsm-S2027-9f8e08583398",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ABBBP_old_auc_H10_R0_S2027.pth",
+        "run_id": "BBBP-H10-R0-S2027-b5c7626a7c88",
+        "sha256": "912c7d76d9135ad65a02e79d35a58ae555034d8e87d1851a81a5a60526b026cd",
+        "test_roc_auc": 0.6860702614379084
+      }
+    },
+    {
+      "dataset": "ABBBP",
+      "condition": "old_auc",
+      "config": {
+        "variant": "no_cl",
+        "seed": 2027,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.1,
+        "random_ratio": 0,
+        "deterministic": false
+      },
+      "run_id": "BBBP-H10-R0-no_cl-S2027-5d07535565c2",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ABBBP_old_auc_H10_R0_S2027.pth",
+        "run_id": "BBBP-H10-R0-S2027-b5c7626a7c88",
+        "sha256": "912c7d76d9135ad65a02e79d35a58ae555034d8e87d1851a81a5a60526b026cd",
+        "test_roc_auc": 0.6860702614379084
+      }
+    },
+    {
+      "dataset": "ABBBP",
+      "condition": "old_auc",
+      "config": {
+        "variant": "no_ecfp",
+        "seed": 2026,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.1,
+        "random_ratio": 0.25,
+        "deterministic": false
+      },
+      "run_id": "BBBP-H10-R25-no_ecfp-S2026-691bd698e993",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ABBBP_old_auc_H10_R25_S2026.pth",
+        "run_id": "BBBP-H10-R25-S2026-78381c75ff5e",
+        "sha256": "1a000d218b045aff64543f5fcfd3479df45280a13c314891b5eda164810a66a9",
+        "test_roc_auc": 0.7118055555555555
+      }
+    },
+    {
+      "dataset": "ABBBP",
+      "condition": "old_auc",
+      "config": {
+        "variant": "no_hsm",
+        "seed": 2026,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.1,
+        "random_ratio": 0.25,
+        "deterministic": false
+      },
+      "run_id": "BBBP-H10-R25-no_hsm-S2026-547f1ec31172",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ABBBP_old_auc_H10_R25_S2026.pth",
+        "run_id": "BBBP-H10-R25-S2026-78381c75ff5e",
+        "sha256": "1a000d218b045aff64543f5fcfd3479df45280a13c314891b5eda164810a66a9",
+        "test_roc_auc": 0.7118055555555555
+      }
+    },
+    {
+      "dataset": "ABBBP",
+      "condition": "old_auc",
+      "config": {
+        "variant": "no_cl",
+        "seed": 2026,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.1,
+        "random_ratio": 0.25,
+        "deterministic": false
+      },
+      "run_id": "BBBP-H10-R25-no_cl-S2026-39cff8125ab7",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ABBBP_old_auc_H10_R25_S2026.pth",
+        "run_id": "BBBP-H10-R25-S2026-78381c75ff5e",
+        "sha256": "1a000d218b045aff64543f5fcfd3479df45280a13c314891b5eda164810a66a9",
+        "test_roc_auc": 0.7118055555555555
+      }
+    },
+    {
+      "dataset": "ABBBP",
+      "condition": "old_auc",
+      "config": {
+        "variant": "no_ecfp",
+        "seed": 2028,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.1,
+        "random_ratio": 0.5,
+        "deterministic": false
+      },
+      "run_id": "BBBP-H10-R50-no_ecfp-S2028-6d64cec10dc7",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ABBBP_old_auc_H10_R50_S2028.pth",
+        "run_id": "BBBP-H10-R50-S2028-89f79e03abd7",
+        "sha256": "6b3f05fc40f8c6286f3dfad680bed263dcb529df8dc1752e3c86a6a63505419e",
+        "test_roc_auc": 0.7202818627450982
+      }
+    },
+    {
+      "dataset": "ABBBP",
+      "condition": "old_auc",
+      "config": {
+        "variant": "no_hsm",
+        "seed": 2028,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.1,
+        "random_ratio": 0.5,
+        "deterministic": false
+      },
+      "run_id": "BBBP-H10-R50-no_hsm-S2028-6e4d51a6a488",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ABBBP_old_auc_H10_R50_S2028.pth",
+        "run_id": "BBBP-H10-R50-S2028-89f79e03abd7",
+        "sha256": "6b3f05fc40f8c6286f3dfad680bed263dcb529df8dc1752e3c86a6a63505419e",
+        "test_roc_auc": 0.7202818627450982
+      }
+    },
+    {
+      "dataset": "ABBBP",
+      "condition": "old_auc",
+      "config": {
+        "variant": "no_cl",
+        "seed": 2028,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.1,
+        "random_ratio": 0.5,
+        "deterministic": false
+      },
+      "run_id": "BBBP-H10-R50-no_cl-S2028-edfd75a831aa",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ABBBP_old_auc_H10_R50_S2028.pth",
+        "run_id": "BBBP-H10-R50-S2028-89f79e03abd7",
+        "sha256": "6b3f05fc40f8c6286f3dfad680bed263dcb529df8dc1752e3c86a6a63505419e",
+        "test_roc_auc": 0.7202818627450982
+      }
+    },
+    {
+      "dataset": "bace",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_ecfp",
+        "seed": 2028,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0,
+        "deterministic": false
+      },
+      "run_id": "BACE-H50-R0-no_ecfp-S2028-003154dd2daa",
+      "owner": "remote",
+      "baseline": {
+        "filename": "BACE_new_loss_H50_R0_S2028.pth",
+        "run_id": "BACE-H50-R0-S2028-b6ff9fe5bf4f",
+        "sha256": "fdb027b9aec4cbb544a1270e47594f30482c2a296c9842046deca0910cdca6ea",
+        "test_roc_auc": 0.879891304347826
+      }
+    },
+    {
+      "dataset": "bace",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_hsm",
+        "seed": 2028,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0,
+        "deterministic": false
+      },
+      "run_id": "BACE-H50-R0-no_hsm-S2028-c9b69c7f4b92",
+      "owner": "remote",
+      "baseline": {
+        "filename": "BACE_new_loss_H50_R0_S2028.pth",
+        "run_id": "BACE-H50-R0-S2028-b6ff9fe5bf4f",
+        "sha256": "fdb027b9aec4cbb544a1270e47594f30482c2a296c9842046deca0910cdca6ea",
+        "test_roc_auc": 0.879891304347826
+      }
+    },
+    {
+      "dataset": "bace",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_cl",
+        "seed": 2028,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0,
+        "deterministic": false
+      },
+      "run_id": "BACE-H50-R0-no_cl-S2028-57afe65003a0",
+      "owner": "remote",
+      "baseline": {
+        "filename": "BACE_new_loss_H50_R0_S2028.pth",
+        "run_id": "BACE-H50-R0-S2028-b6ff9fe5bf4f",
+        "sha256": "fdb027b9aec4cbb544a1270e47594f30482c2a296c9842046deca0910cdca6ea",
+        "test_roc_auc": 0.879891304347826
+      }
+    },
+    {
+      "dataset": "bace",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_ecfp",
+        "seed": 2027,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0.25,
+        "deterministic": false
+      },
+      "run_id": "BACE-H50-R25-no_ecfp-S2027-1965d8dc0e80",
+      "owner": "remote",
+      "baseline": {
+        "filename": "BACE_new_loss_H50_R25_S2027.pth",
+        "run_id": "BACE-H50-R25-S2027-c5f9f31e02c8",
+        "sha256": "60af75e90bb9a81d01ca56df9de5ba5c40830749eca24d2bca4d5a9e02f84dd8",
+        "test_roc_auc": 0.8619565217391304
+      }
+    },
+    {
+      "dataset": "bace",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_hsm",
+        "seed": 2027,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0.25,
+        "deterministic": false
+      },
+      "run_id": "BACE-H50-R25-no_hsm-S2027-af672f040f6b",
+      "owner": "remote",
+      "baseline": {
+        "filename": "BACE_new_loss_H50_R25_S2027.pth",
+        "run_id": "BACE-H50-R25-S2027-c5f9f31e02c8",
+        "sha256": "60af75e90bb9a81d01ca56df9de5ba5c40830749eca24d2bca4d5a9e02f84dd8",
+        "test_roc_auc": 0.8619565217391304
+      }
+    },
+    {
+      "dataset": "bace",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_cl",
+        "seed": 2027,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0.25,
+        "deterministic": false
+      },
+      "run_id": "BACE-H50-R25-no_cl-S2027-377c0210aa89",
+      "owner": "remote",
+      "baseline": {
+        "filename": "BACE_new_loss_H50_R25_S2027.pth",
+        "run_id": "BACE-H50-R25-S2027-c5f9f31e02c8",
+        "sha256": "60af75e90bb9a81d01ca56df9de5ba5c40830749eca24d2bca4d5a9e02f84dd8",
+        "test_roc_auc": 0.8619565217391304
+      }
+    },
+    {
+      "dataset": "bace",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_ecfp",
+        "seed": 2026,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0.5,
+        "deterministic": false
+      },
+      "run_id": "BACE-H50-R50-no_ecfp-S2026-aed64d461fa3",
+      "owner": "remote",
+      "baseline": {
+        "filename": "BACE_new_loss_H50_R50_S2026.pth",
+        "run_id": "BACE-H50-R50-S2026-999cf53f4745",
+        "sha256": "b62d475fd4fa2029deb444c15c86636096c9d1a4f8df1f32e6e027805ce0c3c7",
+        "test_roc_auc": 0.8684782608695653
+      }
+    },
+    {
+      "dataset": "bace",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_hsm",
+        "seed": 2026,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0.5,
+        "deterministic": false
+      },
+      "run_id": "BACE-H50-R50-no_hsm-S2026-e8f61a9cae24",
+      "owner": "remote",
+      "baseline": {
+        "filename": "BACE_new_loss_H50_R50_S2026.pth",
+        "run_id": "BACE-H50-R50-S2026-999cf53f4745",
+        "sha256": "b62d475fd4fa2029deb444c15c86636096c9d1a4f8df1f32e6e027805ce0c3c7",
+        "test_roc_auc": 0.8684782608695653
+      }
+    },
+    {
+      "dataset": "bace",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_cl",
+        "seed": 2026,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0.5,
+        "deterministic": false
+      },
+      "run_id": "BACE-H50-R50-no_cl-S2026-667e9c9f4cfa",
+      "owner": "remote",
+      "baseline": {
+        "filename": "BACE_new_loss_H50_R50_S2026.pth",
+        "run_id": "BACE-H50-R50-S2026-999cf53f4745",
+        "sha256": "b62d475fd4fa2029deb444c15c86636096c9d1a4f8df1f32e6e027805ce0c3c7",
+        "test_roc_auc": 0.8684782608695653
+      }
+    },
+    {
+      "dataset": "clintox",
+      "condition": "new_auc",
+      "config": {
+        "variant": "no_ecfp",
+        "seed": 2026,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.3,
+        "random_ratio": 0.5,
+        "deterministic": false
+      },
+      "run_id": "CT-H30-R50-no_ecfp-S2026-11e745c444f9",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ClinTox_new_auc_H30_R50_S2026.pth",
+        "run_id": "CT-H30-R50-S2026-6a8bd40b7ec2",
+        "sha256": "d6b966250305c715d6eac79cd0a352d7538a136c083bd278e822f43acf0d7787",
+        "test_roc_auc": 0.8568033273915627
+      }
+    },
+    {
+      "dataset": "clintox",
+      "condition": "new_auc",
+      "config": {
+        "variant": "no_hsm",
+        "seed": 2026,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.3,
+        "random_ratio": 0.5,
+        "deterministic": false
+      },
+      "run_id": "CT-H30-R50-no_hsm-S2026-aac311a60d13",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ClinTox_new_auc_H30_R50_S2026.pth",
+        "run_id": "CT-H30-R50-S2026-6a8bd40b7ec2",
+        "sha256": "d6b966250305c715d6eac79cd0a352d7538a136c083bd278e822f43acf0d7787",
+        "test_roc_auc": 0.8568033273915627
+      }
+    },
+    {
+      "dataset": "clintox",
+      "condition": "new_auc",
+      "config": {
+        "variant": "no_cl",
+        "seed": 2026,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.3,
+        "random_ratio": 0.5,
+        "deterministic": false
+      },
+      "run_id": "CT-H30-R50-no_cl-S2026-326a77e4e6f3",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ClinTox_new_auc_H30_R50_S2026.pth",
+        "run_id": "CT-H30-R50-S2026-6a8bd40b7ec2",
+        "sha256": "d6b966250305c715d6eac79cd0a352d7538a136c083bd278e822f43acf0d7787",
+        "test_roc_auc": 0.8568033273915627
+      }
+    },
+    {
+      "dataset": "clintox",
+      "condition": "new_auc",
+      "config": {
+        "variant": "no_ecfp",
+        "seed": 2028,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0,
+        "deterministic": false
+      },
+      "run_id": "CT-H50-R0-no_ecfp-S2028-9400650334b2",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ClinTox_new_auc_H50_R0_S2028.pth",
+        "run_id": "CT-H50-R0-S2028-eb3586f65351",
+        "sha256": "117daf09f1b363157b4bfeb508809a0891dbf5c5bd24f683b1d0900ae179509f",
+        "test_roc_auc": 0.8193701723113488
+      }
+    },
+    {
+      "dataset": "clintox",
+      "condition": "new_auc",
+      "config": {
+        "variant": "no_hsm",
+        "seed": 2028,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0,
+        "deterministic": false
+      },
+      "run_id": "CT-H50-R0-no_hsm-S2028-a445c2c251e6",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ClinTox_new_auc_H50_R0_S2028.pth",
+        "run_id": "CT-H50-R0-S2028-eb3586f65351",
+        "sha256": "117daf09f1b363157b4bfeb508809a0891dbf5c5bd24f683b1d0900ae179509f",
+        "test_roc_auc": 0.8193701723113488
+      }
+    },
+    {
+      "dataset": "clintox",
+      "condition": "new_auc",
+      "config": {
+        "variant": "no_cl",
+        "seed": 2028,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0,
+        "deterministic": false
+      },
+      "run_id": "CT-H50-R0-no_cl-S2028-c21bb2e15a19",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ClinTox_new_auc_H50_R0_S2028.pth",
+        "run_id": "CT-H50-R0-S2028-eb3586f65351",
+        "sha256": "117daf09f1b363157b4bfeb508809a0891dbf5c5bd24f683b1d0900ae179509f",
+        "test_roc_auc": 0.8193701723113488
+      }
+    },
+    {
+      "dataset": "clintox",
+      "condition": "new_auc",
+      "config": {
+        "variant": "no_ecfp",
+        "seed": 2027,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0.25,
+        "deterministic": false
+      },
+      "run_id": "CT-H50-R25-no_ecfp-S2027-8eeb57d9824a",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ClinTox_new_auc_H50_R25_S2027.pth",
+        "run_id": "CT-H50-R25-S2027-741813482587",
+        "sha256": "fc1b38ecfcf8fb963bdaedb1f69c32a419886176ace5e6f43f6f09bc8892f7ea",
+        "test_roc_auc": 0.8140225787284611
+      }
+    },
+    {
+      "dataset": "clintox",
+      "condition": "new_auc",
+      "config": {
+        "variant": "no_hsm",
+        "seed": 2027,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0.25,
+        "deterministic": false
+      },
+      "run_id": "CT-H50-R25-no_hsm-S2027-5701fd4ce5ff",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ClinTox_new_auc_H50_R25_S2027.pth",
+        "run_id": "CT-H50-R25-S2027-741813482587",
+        "sha256": "fc1b38ecfcf8fb963bdaedb1f69c32a419886176ace5e6f43f6f09bc8892f7ea",
+        "test_roc_auc": 0.8140225787284611
+      }
+    },
+    {
+      "dataset": "clintox",
+      "condition": "new_auc",
+      "config": {
+        "variant": "no_cl",
+        "seed": 2027,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0.25,
+        "deterministic": false
+      },
+      "run_id": "CT-H50-R25-no_cl-S2027-d26330ed2778",
+      "owner": "remote",
+      "baseline": {
+        "filename": "ClinTox_new_auc_H50_R25_S2027.pth",
+        "run_id": "CT-H50-R25-S2027-741813482587",
+        "sha256": "fc1b38ecfcf8fb963bdaedb1f69c32a419886176ace5e6f43f6f09bc8892f7ea",
+        "test_roc_auc": 0.8140225787284611
+      }
+    },
+    {
+      "dataset": "HIV",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_ecfp",
+        "seed": 2026,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.3,
+        "random_ratio": 0.5,
+        "deterministic": false
+      },
+      "run_id": "HIV-H30-R50-no_ecfp-S2026-dfd140cd7e37",
+      "owner": "remote",
+      "baseline": {
+        "filename": "HIV_new_loss_H30_R50_S2026.pth",
+        "run_id": "HIV-H30-R50-S2026-62376a62ff8d",
+        "sha256": "e9e40e5cf2234fd797a6c7188bb1aa9a3e7c9f5a93633a92ef97f049eedd374a",
+        "test_roc_auc": 0.7763994357815006
+      }
+    },
+    {
+      "dataset": "HIV",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_hsm",
+        "seed": 2026,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.3,
+        "random_ratio": 0.5,
+        "deterministic": false
+      },
+      "run_id": "HIV-H30-R50-no_hsm-S2026-ae3cee4974ae",
+      "owner": "remote",
+      "baseline": {
+        "filename": "HIV_new_loss_H30_R50_S2026.pth",
+        "run_id": "HIV-H30-R50-S2026-62376a62ff8d",
+        "sha256": "e9e40e5cf2234fd797a6c7188bb1aa9a3e7c9f5a93633a92ef97f049eedd374a",
+        "test_roc_auc": 0.7763994357815006
+      }
+    },
+    {
+      "dataset": "HIV",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_cl",
+        "seed": 2026,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.3,
+        "random_ratio": 0.5,
+        "deterministic": false
+      },
+      "run_id": "HIV-H30-R50-no_cl-S2026-d89fa20fcedb",
+      "owner": "remote",
+      "baseline": {
+        "filename": "HIV_new_loss_H30_R50_S2026.pth",
+        "run_id": "HIV-H30-R50-S2026-62376a62ff8d",
+        "sha256": "e9e40e5cf2234fd797a6c7188bb1aa9a3e7c9f5a93633a92ef97f049eedd374a",
+        "test_roc_auc": 0.7763994357815006
+      }
+    },
+    {
+      "dataset": "HIV",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_ecfp",
+        "seed": 2028,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0,
+        "deterministic": false
+      },
+      "run_id": "HIV-H50-R0-no_ecfp-S2028-9646f2d811ed",
+      "owner": "remote",
+      "baseline": {
+        "filename": "HIV_new_loss_H50_R0_S2028.pth",
+        "run_id": "HIV-H50-R0-S2028-517036a9d59a",
+        "sha256": "acd2c18a152e1a8127acde0ba6aa011d1611be2a48f5cb03b2c794ec6821411e",
+        "test_roc_auc": 0.805143663169285
+      }
+    },
+    {
+      "dataset": "HIV",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_hsm",
+        "seed": 2028,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0,
+        "deterministic": false
+      },
+      "run_id": "HIV-H50-R0-no_hsm-S2028-d74bddfb0c7f",
+      "owner": "remote",
+      "baseline": {
+        "filename": "HIV_new_loss_H50_R0_S2028.pth",
+        "run_id": "HIV-H50-R0-S2028-517036a9d59a",
+        "sha256": "acd2c18a152e1a8127acde0ba6aa011d1611be2a48f5cb03b2c794ec6821411e",
+        "test_roc_auc": 0.805143663169285
+      }
+    },
+    {
+      "dataset": "HIV",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_cl",
+        "seed": 2028,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0,
+        "deterministic": false
+      },
+      "run_id": "HIV-H50-R0-no_cl-S2028-ae063dd3a214",
+      "owner": "remote",
+      "baseline": {
+        "filename": "HIV_new_loss_H50_R0_S2028.pth",
+        "run_id": "HIV-H50-R0-S2028-517036a9d59a",
+        "sha256": "acd2c18a152e1a8127acde0ba6aa011d1611be2a48f5cb03b2c794ec6821411e",
+        "test_roc_auc": 0.805143663169285
+      }
+    },
+    {
+      "dataset": "HIV",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_ecfp",
+        "seed": 2027,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0.5,
+        "deterministic": false
+      },
+      "run_id": "HIV-H50-R50-no_ecfp-S2027-26d23a267ae0",
+      "owner": "remote",
+      "baseline": {
+        "filename": "HIV_new_loss_H50_R50_S2027.pth",
+        "run_id": "HIV-H50-R50-S2027-584bbeb0ced2",
+        "sha256": "5e83df5c76a39b6261fd16738551c25397c0e5360191beefa782821502d538a1",
+        "test_roc_auc": 0.7681506386103221
+      }
+    },
+    {
+      "dataset": "HIV",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_hsm",
+        "seed": 2027,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0.5,
+        "deterministic": false
+      },
+      "run_id": "HIV-H50-R50-no_hsm-S2027-dd21c1e86178",
+      "owner": "remote",
+      "baseline": {
+        "filename": "HIV_new_loss_H50_R50_S2027.pth",
+        "run_id": "HIV-H50-R50-S2027-584bbeb0ced2",
+        "sha256": "5e83df5c76a39b6261fd16738551c25397c0e5360191beefa782821502d538a1",
+        "test_roc_auc": 0.7681506386103221
+      }
+    },
+    {
+      "dataset": "HIV",
+      "condition": "new_loss",
+      "config": {
+        "variant": "no_cl",
+        "seed": 2027,
+        "epochs": 500,
+        "encoder_lr": 0.001,
+        "classifier_lr": 1e-05,
+        "patience": 50,
+        "early_stop_start": 301,
+        "cls_batch_size": 128,
+        "anchor_batch_size": 128,
+        "encoder_chunk_size": 1024,
+        "threads": 4,
+        "device": "cuda",
+        "invalid_policy": "error",
+        "cache_dir": "",
+        "hard_ratio": 0.5,
+        "random_ratio": 0.5,
+        "deterministic": false
+      },
+      "run_id": "HIV-H50-R50-no_cl-S2027-2573b56227b2",
+      "owner": "remote",
+      "baseline": {
+        "filename": "HIV_new_loss_H50_R50_S2027.pth",
+        "run_id": "HIV-H50-R50-S2027-584bbeb0ced2",
+        "sha256": "5e83df5c76a39b6261fd16738551c25397c0e5360191beefa782821502d538a1",
+        "test_roc_auc": 0.7681506386103221
+      }
+    }
+  ]
+}

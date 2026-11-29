@@ -1,0 +1,558 @@
+{
+  "dataset": "all",
+  "count": 60,
+  "fixed_inputs": {
+    "ABBBP": {
+      "csv_sha256": "b34353c615fcff2ee3892d536a863676054c1cdd0c34737e7fd9c31e7e767921",
+      "splits": {
+        "train": {
+          "records": 1576,
+          "positives": 279,
+          "negatives": 1297,
+          "sdf_sha256": "afa43fcbdc69f2b67075f37b8e1b83ab33159b73b4d650752f792cf72e35abeb",
+          "records_with_3d": 0,
+          "duplicate_canonical_smiles": 0
+        },
+        "val": {
+          "records": 197,
+          "positives": 98,
+          "negatives": 99,
+          "sdf_sha256": "b8a0a9a1c9b7cd2425a75e0fe753e6db1e5ff63dc0931036336125721febec9d",
+          "records_with_3d": 0,
+          "duplicate_canonical_smiles": 0
+        },
+        "test": {
+          "records": 198,
+          "positives": 96,
+          "negatives": 102,
+          "sdf_sha256": "46842f89d9df6facb7aad165e6e0268b10f29059869e8d9f651df126a6793728",
+          "records_with_3d": 0,
+          "duplicate_canonical_smiles": 0
+        }
+      }
+    },
+    "clintox": {
+      "csv_sha256": "825d023bf510858336378176c8798883352969b157245b8d7af6bfec376e7f9d",
+      "splits": {
+        "train": {
+          "records": 925,
+          "positives": 59,
+          "negatives": 866,
+          "sdf_sha256": "3c7259d2e5cd33d650a5d3b490f87cd206c15751bdeae5173b27b0f0b2443815",
+          "records_with_3d": 0,
+          "duplicate_canonical_smiles": 0
+        },
+        "val": {
+          "records": 116,
+          "positives": 7,
+          "negatives": 109,
+          "sdf_sha256": "7fa380f29330c1138c31e4151382bdd977db60d39918b23a1913c2c8daa09b18",
+          "records_with_3d": 0,
+          "duplicate_canonical_smiles": 0
+        },
+        "test": {
+          "records": 116,
+          "positives": 17,
+          "negatives": 99,
+          "sdf_sha256": "fcc46d8f38a0db8b27d86dd7578370fefb546a071553ded5a5d97f0e23342334",
+          "records_with_3d": 0,
+          "duplicate_canonical_smiles": 0
+        }
+      }
+    },
+    "HIV": {
+      "csv_sha256": "8e3636392780bc082eebc581572b0b32cb3a8d2cbdba9f948968668c92749d40",
+      "splits": {
+        "train": {
+          "records": 32898,
+          "positives": 1232,
+          "negatives": 31666,
+          "sdf_sha256": "fb2447c07a656fb89363559a36a31cc541e0bcf62136356aa7c812ec8c506981",
+          "records_with_3d": 0,
+          "duplicate_canonical_smiles": 0
+        },
+        "val": {
+          "records": 4111,
+          "positives": 81,
+          "negatives": 4030,
+          "sdf_sha256": "81d11ad5cef3fefbc990f4849445a0ccc17587e4c165c7f26a50f4ba630d4d8f",
+          "records_with_3d": 0,
+          "duplicate_canonical_smiles": 0
+        },
+        "test": {
+          "records": 4111,
+          "positives": 130,
+          "negatives": 3981,
+          "sdf_sha256": "c12cca5f9a495295c777555c511e9c492bbfc9bac20fda59e32194662ce88b02",
+          "records_with_3d": 0,
+          "duplicate_canonical_smiles": 0
+        }
+      }
+    },
+    "bace": {
+      "csv_sha256": "e7ac1b0531459e480d503de5fb0ee198cf383b5066770689f80b03ef0e0b5bff",
+      "splits": {
+        "train": {
+          "records": 1210,
+          "positives": 515,
+          "negatives": 695,
+          "sdf_sha256": "23dc1d39b5e21e044a000193a353f1880e35d95e078684572d51f70ea34e60e3",
+          "records_with_3d": 0,
+          "duplicate_canonical_smiles": 0
+        },
+        "val": {
+          "records": 151,
+          "positives": 84,
+          "negatives": 67,
+          "sdf_sha256": "460bfc5b5c6a4c58bb9ab6b8a021c8a35dab3297b84440fa420c0ebccc90a3cd",
+          "records_with_3d": 0,
+          "duplicate_canonical_smiles": 0
+        },
+        "test": {
+          "records": 152,
+          "positives": 92,
+          "negatives": 60,
+          "sdf_sha256": "815734b36b1323edb84a328cc8471a545e0bf61074d906e3c12f56cdf69a483c",
+          "records_with_3d": 0,
+          "duplicate_canonical_smiles": 0
+        }
+      }
+    }
+  },
+  "sources": {
+    "molclr": {
+      "url": "https://github.com/yuyangw/MolCLR",
+      "commit": "3d3bc1912be27b0c97435fd9134f4d4c73d4c5ab"
+    },
+    "dgllife": {
+      "url": "https://github.com/awslabs/dgl-lifesci",
+      "commit": "20cee8f3a2be314e34c0e696e797884630d0863e"
+    },
+    "chemprop": {
+      "url": "https://github.com/chemprop/chemprop",
+      "commit": "02c760216ec03488b69b41abe184589b9c996d74"
+    }
+  },
+  "entries": [
+    {
+      "dataset": "ABBBP",
+      "model": "gcn",
+      "seed": 2026,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "ABBBP",
+      "model": "gcn",
+      "seed": 2027,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "ABBBP",
+      "model": "gcn",
+      "seed": 2028,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "ABBBP",
+      "model": "gin",
+      "seed": 2026,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "ABBBP",
+      "model": "gin",
+      "seed": 2027,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "ABBBP",
+      "model": "gin",
+      "seed": 2028,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "ABBBP",
+      "model": "schnet",
+      "seed": 2026,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "ABBBP",
+      "model": "schnet",
+      "seed": 2027,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "ABBBP",
+      "model": "schnet",
+      "seed": 2028,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "ABBBP",
+      "model": "mgcn",
+      "seed": 2026,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "ABBBP",
+      "model": "mgcn",
+      "seed": 2027,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "ABBBP",
+      "model": "mgcn",
+      "seed": 2028,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "ABBBP",
+      "model": "dmpnn",
+      "seed": 2026,
+      "source": "chemprop",
+      "adapter": "upstream_adapters/chemprop_v1.py"
+    },
+    {
+      "dataset": "ABBBP",
+      "model": "dmpnn",
+      "seed": 2027,
+      "source": "chemprop",
+      "adapter": "upstream_adapters/chemprop_v1.py"
+    },
+    {
+      "dataset": "ABBBP",
+      "model": "dmpnn",
+      "seed": 2028,
+      "source": "chemprop",
+      "adapter": "upstream_adapters/chemprop_v1.py"
+    },
+    {
+      "dataset": "clintox",
+      "model": "gcn",
+      "seed": 2026,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "clintox",
+      "model": "gcn",
+      "seed": 2027,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "clintox",
+      "model": "gcn",
+      "seed": 2028,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "clintox",
+      "model": "gin",
+      "seed": 2026,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "clintox",
+      "model": "gin",
+      "seed": 2027,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "clintox",
+      "model": "gin",
+      "seed": 2028,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "clintox",
+      "model": "schnet",
+      "seed": 2026,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "clintox",
+      "model": "schnet",
+      "seed": 2027,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "clintox",
+      "model": "schnet",
+      "seed": 2028,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "clintox",
+      "model": "mgcn",
+      "seed": 2026,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "clintox",
+      "model": "mgcn",
+      "seed": 2027,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "clintox",
+      "model": "mgcn",
+      "seed": 2028,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "clintox",
+      "model": "dmpnn",
+      "seed": 2026,
+      "source": "chemprop",
+      "adapter": "upstream_adapters/chemprop_v1.py"
+    },
+    {
+      "dataset": "clintox",
+      "model": "dmpnn",
+      "seed": 2027,
+      "source": "chemprop",
+      "adapter": "upstream_adapters/chemprop_v1.py"
+    },
+    {
+      "dataset": "clintox",
+      "model": "dmpnn",
+      "seed": 2028,
+      "source": "chemprop",
+      "adapter": "upstream_adapters/chemprop_v1.py"
+    },
+    {
+      "dataset": "HIV",
+      "model": "gcn",
+      "seed": 2026,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "HIV",
+      "model": "gcn",
+      "seed": 2027,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "HIV",
+      "model": "gcn",
+      "seed": 2028,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "HIV",
+      "model": "gin",
+      "seed": 2026,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "HIV",
+      "model": "gin",
+      "seed": 2027,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "HIV",
+      "model": "gin",
+      "seed": 2028,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "HIV",
+      "model": "schnet",
+      "seed": 2026,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "HIV",
+      "model": "schnet",
+      "seed": 2027,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "HIV",
+      "model": "schnet",
+      "seed": 2028,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "HIV",
+      "model": "mgcn",
+      "seed": 2026,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "HIV",
+      "model": "mgcn",
+      "seed": 2027,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "HIV",
+      "model": "mgcn",
+      "seed": 2028,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "HIV",
+      "model": "dmpnn",
+      "seed": 2026,
+      "source": "chemprop",
+      "adapter": "upstream_adapters/chemprop_v1.py"
+    },
+    {
+      "dataset": "HIV",
+      "model": "dmpnn",
+      "seed": 2027,
+      "source": "chemprop",
+      "adapter": "upstream_adapters/chemprop_v1.py"
+    },
+    {
+      "dataset": "HIV",
+      "model": "dmpnn",
+      "seed": 2028,
+      "source": "chemprop",
+      "adapter": "upstream_adapters/chemprop_v1.py"
+    },
+    {
+      "dataset": "bace",
+      "model": "gcn",
+      "seed": 2026,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "bace",
+      "model": "gcn",
+      "seed": 2027,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "bace",
+      "model": "gcn",
+      "seed": 2028,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "bace",
+      "model": "gin",
+      "seed": 2026,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "bace",
+      "model": "gin",
+      "seed": 2027,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "bace",
+      "model": "gin",
+      "seed": 2028,
+      "source": "molclr",
+      "adapter": "upstream_adapters/molclr.py"
+    },
+    {
+      "dataset": "bace",
+      "model": "schnet",
+      "seed": 2026,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "bace",
+      "model": "schnet",
+      "seed": 2027,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "bace",
+      "model": "schnet",
+      "seed": 2028,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "bace",
+      "model": "mgcn",
+      "seed": 2026,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "bace",
+      "model": "mgcn",
+      "seed": 2027,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "bace",
+      "model": "mgcn",
+      "seed": 2028,
+      "source": "dgllife",
+      "adapter": "upstream_adapters/geometry.py"
+    },
+    {
+      "dataset": "bace",
+      "model": "dmpnn",
+      "seed": 2026,
+      "source": "chemprop",
+      "adapter": "upstream_adapters/chemprop_v1.py"
+    },
+    {
+      "dataset": "bace",
+      "model": "dmpnn",
+      "seed": 2027,
+      "source": "chemprop",
+      "adapter": "upstream_adapters/chemprop_v1.py"
+    },
+    {
+      "dataset": "bace",
+      "model": "dmpnn",
+      "seed": 2028,
+      "source": "chemprop",
+      "adapter": "upstream_adapters/chemprop_v1.py"
+    }
+  ]
+}
